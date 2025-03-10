@@ -66,7 +66,7 @@ If the Sno-Bee finds themself in a hallway, their behavior will be as follows:
 * If there’s only one available path (like an alley), the Sno-Bee will start counting the positions it moves. In the event that the positions repeat after 2 movements, the Sno-Bee will promote immediately to a Breaker Sno-Bee to free itself.
 * If there’re 2 available paths (like a hallway), the Sno-Bee will tend to follow the hallway.
 * If there’re 3 available paths, it will choose one at random and discard the direction from which it came from.
-* If there’re 4 available paths, it will go towards Pengo 50% of times.
+* If there’re 4 available paths, it will go towards Pengo 50% of the time.
 
 The AI of Sno-Bees also evolves throughout the stages. In the starting levels, they will favour straight pathways. In contrast, in the later stages, they will tend to go directly towards pengo.
 
