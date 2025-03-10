@@ -22,4 +22,4 @@ Yin Ye
 * Programmer
 
 # **Index**
-1. General Analysis
+1. [General Analysis](https://github.com/Renyi03/Project-1/wiki/General-Analysis)
