@@ -24,3 +24,6 @@ Yin Ye
 # **Index**
 1. [General Analysis](https://github.com/Renyi03/Project-1/wiki/General-Analysis)
 2. [Design](https://github.com/Renyi03/Project-1/wiki/Design)
+3. [UI](https://github.com/Renyi03/Project-1/wiki/UI)
+4. [Audio](https://github.com/Renyi03/Project-1/wiki/Audio)
+5. [Art](https://github.com/Renyi03/Project-1/wiki/Art)
