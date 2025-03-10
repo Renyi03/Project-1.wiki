@@ -11,4 +11,4 @@ Pengo is a pixel art game with a vibrant, saturated and colorful palette. The ma
 ## Initial animation
 ![](https://www.spriters-resource.com/resources/sheets/113/116190.png?updated=1555783707)
 ## Level art
-![](https://www.spriters-resource.com/resources/sheets/113/116190.png?updated=1555783707)
+![](https://www.spriters-resource.com/resources/sheets/83/85646.png?updated=1555783655)
