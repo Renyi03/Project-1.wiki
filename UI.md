@@ -9,6 +9,7 @@ There is also an animation of the title and SEGA logo.
 Some penguins and Sno-Bees appear in an ice field with an “aurora borealis” in the sky.
 
 **First level**
+
 The main gameplay loop of the game.
 
 **Time screen**
