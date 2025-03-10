@@ -11,9 +11,12 @@ _Pengo's logo_
 # **Team members**
 Sofia Barja
 * [sofia-221b](https://github.com/sofia-221b)
+* Programmer
 
 Clara Sanchez
 * [Valkyn22](https://github.com/Valkyn22)
+* Programmer
 
 Yin Ye
 * [Renyi03](https://github.com/Renyi03)
+* Programmer
