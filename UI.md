@@ -17,8 +17,9 @@ After each level, bonus points are given depending on the time the player spent 
 
 **Score**
 
-There is a list of the five highest scores, with its player’s names and the act they reached.
+There is a list of the five highest scores, with its players' names and the act they reached.
 
 **End screen**
 
 There appears a text on screen saying “Thanks for playing. Try once more!”
+# **HUD Analysis**
