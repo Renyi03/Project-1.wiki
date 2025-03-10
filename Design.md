@@ -26,9 +26,9 @@ Additionally, there are four walls around the perimeter of the map that the play
 
 
 # **Gameplay**
-To control Pengo the player uses just a joystick and a button. If the player presses the button while pushing the joystick against an ice block or a diamond there will be 2 consequences: the player is gonna push the block since the block meets another piece of block or, if there is another block facing the block you are trying to push, the first one is gonna break.
+To control Pengo the player uses just a joystick and a button. If the player presses the button while pushing the joystick against an ice block or a diamond, there can be 2 consequences: pushing the block since the block meets another one or, if there is another block facing the one you are trying to push, the first one is going to break.
 
-The goal of the game is to destroy all the Sno-Bees by pushing ice blocks to squash them, run over them after stunning them at a wall or crushing blocks that contain Sno-Bee eggs. If Pengo touches an active Sno-Bee or a Blob, the player loses one life. The game ends when all the lives are lost. Depending on how much time it took the player to pass the level, there will be some awards bonus points.
+The goal of the game is to destroy all the Sno-Bees by pushing ice blocks to squash them, running over them after stunning them at a wall, or crushing blocks that contain Sno-Bee eggs. If Pengo touches an active Sno-Bee or a Blob, the player loses one life. The game ends when all the lives are lost. Depending on how much time it took the player to pass the level, there will be some awards and bonus points.
 
 At the beginning of each level, a certain number of eggs will emerge into Sno-Bees. Said eggs will flash each time that a Sno-Bee dies, for example; if one Sno-Bee dies, one block will flash, if two Sno-Bees die, two blocks will flash, and so on. The eggs can be eliminated if the player crushes the ice blocks that contain them.
 ## **Points/scoring**
@@ -38,9 +38,9 @@ One way to win points is to crush the Sno-Bee pushing the ice blocks into them:
 * **3200 points** for 3 Sno-Bee crushed
 * **6400 points** for 4 Sno-Bee crushed
 
-Another way is when the player has to push a side wall, this wall (that is water) vibrates and if there’s any adjacent Sno-Bee there, it will stay stunned for some seconds. If the player passes through them when they are stunned, the player will win **100 points**. In the map, there are three diamond blocks that can not be destroyed. If the player aligns these blocks, he/she will win **10000 points**, but, if those diamonds are against any walls, the player will only receive **5000 points**. This alignment will also stun all the Sno-Bees for a short time.
+Another way is when the player has to push a side wall, this wall (that is water) vibrates and if there’s any adjacent Sno-Bee there, it will stay stunned for some seconds. If the player passes through them while they are stunned, the player will win **100 points**. In the map, there are three diamond blocks that cannot be destroyed. If the player aligns these blocks, they will win **10000** points. But if those diamonds are against any walls, the player will only receive **5000** points. This alignment will also stun all the Sno-Bees for a short time.
 
-Crushing an ice block that contains a Sno-Bee egg will award 500 points, and 30 points if it is a normal ice block.
+Crushing an ice block that contains a Sno-Bee egg will award **500** points, and **30** points if it is a normal ice block.
 
 Depending on how long the player takes to finish each round:
 * If is less than 20 seconds **5000 points**
@@ -70,7 +70,7 @@ If the Sno-Bee finds themself in a hallway, their behavior will be as follows:
 * If there’re 3 available paths, it will choose one at random and discard the direction from which it came from.
 * If there’re 4 available paths, it will go towards Pengo 50% of the time.
 
-The AI of Sno-Bees also evolves throughout the stages. In the starting levels, they will favour straight pathways. In contrast, in the later stages, they will tend to go directly towards pengo.
+The AI of Sno-Bees also evolves throughout the stages. In the starting levels, they will favour straight pathways. In contrast, in the later stages, they will tend to go directly towards Pengo.
 
 Those Sno-Bees that find themselves in the same row or column as a sliding ice block will have one of the 3 following behaviors:
 * If they haven’t finished their route, they will keep following it.
