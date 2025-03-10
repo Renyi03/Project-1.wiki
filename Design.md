@@ -15,11 +15,13 @@ The number of Sno-Bees (eggs included) on each level in the first version of the
 
 As for the game’s collision layout, since Pengo is a grid-based game, its collision system follows structured rules that are tied to the maze’s layout.
 ## **Collision layout**
+The aforementioned maze is a 13x15 grid layout where each tile may contain an empty space without any collisions or an object the player can collide with:
+* Ice blocks: can be pushed by the player and crushed by both the player and the enemies. A collision check occurs after Pengo pushes an ice block where the game inspects whether the space behind it is empty or not. If it’s empty, the block will slide in the direction the player pushed it until it hits another solid object. If there’s a solid object behind it, the block will be crushed. Furthermore, if the block hits a Snow-Bee while it’s sliding, the enemy will be defeated and award points to the player.
+* Diamond blocks: unbreakable objects that can also be pushed, the same collision rules as the ice blocks are applied when the player pushes them.
+* Sno-Bees: enemies that move around the grid map in the four main directions (up, down, left, right) following their own algorithm specified in the Gameplay section.
 
+Additionally, there are four walls around the perimeter of the map that the player can’t trespass. However, the player is able to interact with it by pushing it and stunning the enemies that enter in contact with it while the wall is shaking.
 
-### **Pengo**
-
-### **Sno-Bees**
 
 # **Gameplay**
 To control Pengo the player uses just a joystick and a button. If the player presses the button while pushing the joystick against an ice block or a diamond there will be 2 consequences: the player is gonna push the block since the block meets another piece of block or, if there is another block facing the block you are trying to push, the first one is gonna break.
