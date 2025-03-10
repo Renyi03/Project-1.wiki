@@ -1,0 +1,1 @@
+![](https://segaretro.org/images/thumb/6/63/Pengo_Arcade_US_GameCard_DiamondBlockMaster.pdf/page1-4429px-Pengo_Arcade_US_GameCard_DiamondBlockMaster.pdf.jpg)
